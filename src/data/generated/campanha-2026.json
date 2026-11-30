@@ -1,6 +1,6 @@
 {
- "geradoEm": "2026-11-26T09:44:34.784Z",
- "dataGeracaoTse": "26/11/2026",
+ "geradoEm": "2026-11-30T22:14:29.879Z",
+ "dataGeracaoTse": "30/11/2026",
  "fonte": "https://cdn.tse.jus.br/estatistica/sead/odsele/prestacao_contas/prestacao_de_contas_eleitorais_candidatos_2026.zip",
  "aviso": "Valores declarados pelo próprio candidato ao TSE (despesas contratadas e receitas). A Justiça Eleitoral ainda julga as contas; retificação muda os números.",
  "candidatos": {
@@ -1270,7 +1270,7 @@
   },
   "10002544107": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-12",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 5631065.59,
     "porTipo": [
@@ -1336,7 +1336,7 @@
     ],
     "pessoas": {
      "valor": 2084565.68,
-     "quantas": 639
+     "quantas": 638
     }
    },
    "receitas": {
@@ -3655,7 +3655,7 @@
   },
   "20002546939": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-19",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 2081013.6,
     "porTipo": [
@@ -3944,7 +3944,7 @@
   },
   "20002547843": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-19",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 3096895.54,
     "porTipo": [
@@ -4017,8 +4017,8 @@
     "total": 3249958,
     "porFonte": {
      "fundoEleitoral": 3135402.27,
-     "fundoPartidario": 0,
-     "outros": 114555.73
+     "fundoPartidario": 4475.73,
+     "outros": 110080
     },
     "porOrigem": [
      [
@@ -8773,7 +8773,7 @@
   },
   "30002538084": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-28",
    "despesas": {
     "total": 1299905.4,
     "porTipo": [
@@ -8843,11 +8843,11 @@
     }
    },
    "receitas": {
-    "total": 1316500,
+    "total": 1366000,
     "porFonte": {
      "fundoEleitoral": 1300000,
      "fundoPartidario": 0,
-     "outros": 16500
+     "outros": 66000
     },
     "porOrigem": [
      [
@@ -8856,10 +8856,10 @@
      ],
      [
       "Recursos de pessoas físicas",
-      16500
+      66000
      ]
     ],
-    "estimavel": 16500
+    "estimavel": 66000
    }
   },
   "30002538135": {
@@ -10132,7 +10132,7 @@
   },
   "40002531441": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-19",
+   "entregueEm": "2026-11-30",
    "despesas": {
     "total": 3020000,
     "porTipo": [
@@ -10202,9 +10202,9 @@
     }
    },
    "receitas": {
-    "total": 3102237.57,
+    "total": 3109112.57,
     "porFonte": {
-     "fundoEleitoral": 2818215.5,
+     "fundoEleitoral": 2825090.5,
      "fundoPartidario": 0,
      "outros": 284022.07
     },
@@ -10219,10 +10219,10 @@
      ],
      [
       "Recursos de outros candidatos",
-      8215.5
+      15090.5
      ]
     ],
-    "estimavel": 82237.57
+    "estimavel": 89112.57
    }
   },
   "40002531445": {
@@ -10417,7 +10417,7 @@
   },
   "40002532272": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-14",
+   "entregueEm": "2026-11-29",
    "despesas": {
     "total": 10304065.97,
     "porTipo": [
@@ -12002,7 +12002,7 @@
   },
   "40002540481": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-19",
+   "entregueEm": "2026-11-29",
    "despesas": {
     "total": 3015214.69,
     "porTipo": [
@@ -12845,7 +12845,7 @@
   },
   "40002542676": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-16",
+   "entregueEm": "2026-11-29",
    "despesas": {
     "total": 2149802,
     "porTipo": [
@@ -14188,11 +14188,11 @@
       50500
      ],
      [
-      "Produção de programas de rádio, televisão ou vídeo",
+      "Despesa com Impulsionamento de Conteúdos",
       50000
      ],
      [
-      "Despesa com Impulsionamento de Conteúdos",
+      "Produção de programas de rádio, televisão ou vídeo",
       50000
      ],
      [
@@ -16095,7 +16095,7 @@
   },
   "50002532697": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 837288.82,
     "porTipo": [
@@ -16574,7 +16574,7 @@
   },
   "50002532910": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-17",
+   "entregueEm": "2026-11-28",
    "despesas": {
     "total": 3099554.34,
     "porTipo": [
@@ -16644,11 +16644,11 @@
     }
    },
    "receitas": {
-    "total": 3114387.05,
+    "total": 3115441.94,
     "porFonte": {
      "fundoEleitoral": 3100000,
      "fundoPartidario": 0,
-     "outros": 14387.05
+     "outros": 15441.94
     },
     "porOrigem": [
      [
@@ -16657,10 +16657,10 @@
      ],
      [
       "Recursos de outros candidatos",
-      7700
+      8754.89
      ]
     ],
-    "estimavel": 14387.05
+    "estimavel": 15441.94
    }
   },
   "50002533133": {
@@ -17318,7 +17318,7 @@
   },
   "50002534990": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-23",
+   "entregueEm": "2026-11-28",
    "despesas": {
     "total": 3142353.44,
     "porTipo": [
@@ -17388,11 +17388,11 @@
     }
    },
    "receitas": {
-    "total": 3147643.1,
+    "total": 3147684.1,
     "porFonte": {
-     "fundoEleitoral": 2895474.1,
+     "fundoEleitoral": 2894415.1,
      "fundoPartidario": 3169,
-     "outros": 249000
+     "outros": 250100
     },
     "porOrigem": [
      [
@@ -17405,10 +17405,10 @@
      ],
      [
       "Recursos de outros candidatos",
-      1978
+      2019
      ]
     ],
-    "estimavel": 5147
+    "estimavel": 5188
    }
   },
   "50002534999": {
@@ -17971,9 +17971,9 @@
   },
   "50002535030": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-21",
+   "entregueEm": "2026-11-30",
    "despesas": {
-    "total": 746802.95,
+    "total": 746840.95,
     "porTipo": [
      [
       "Diversas a especificar",
@@ -18005,7 +18005,7 @@
      ],
      [
       "Outros",
-      34164.55
+      34202.55
      ]
     ],
     "empresas": [
@@ -18260,7 +18260,7 @@
   },
   "50002535050": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-21",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 651421.66,
     "porTipo": [
@@ -18330,9 +18330,9 @@
     }
    },
    "receitas": {
-    "total": 688207.17,
+    "total": 689107.17,
     "porFonte": {
-     "fundoEleitoral": 463038.17,
+     "fundoEleitoral": 463938.17,
      "fundoPartidario": 3169,
      "outros": 222000
     },
@@ -18343,14 +18343,14 @@
      ],
      [
       "Recursos de outros candidatos",
-      179362.07
+      180262.07
      ],
      [
       "Recursos de pessoas físicas",
       32000
      ]
     ],
-    "estimavel": 36531.07
+    "estimavel": 37431.07
    }
   },
   "50002535060": {
@@ -18414,14 +18414,14 @@
       "02406723000110"
      ],
      [
-      "MACEDO E NOVAIS, ADVOGADOS ASSOCIADOS",
+      "MACEDO E NOVAIS,ADVOGADOS ASSOCIADOS",
       36448.99,
       "08464431000110"
      ]
     ],
     "pessoas": {
-     "valor": 358424.79,
-     "quantas": 85
+     "valor": 360153.75,
+     "quantas": 86
     }
    },
    "receitas": {
@@ -21575,8 +21575,8 @@
      ]
     ],
     "pessoas": {
-     "valor": 25242,
-     "quantas": 18
+     "valor": 26242,
+     "quantas": 19
     }
    },
    "receitas": {
@@ -22199,17 +22199,17 @@
   },
   "50002538687": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-12",
+   "entregueEm": "2026-11-27",
    "despesas": {
-    "total": 813159.23,
+    "total": 813159.73,
     "porTipo": [
      [
       "Atividades de militância e mobilização de rua",
-      513013.5
+      523013.5
      ],
      [
       "Serviços prestados por terceiros",
-      131431
+      111031
      ],
      [
       "Serviços advocatícios",
@@ -22221,7 +22221,7 @@
      ],
      [
       "Publicidade por materiais impressos",
-      20630
+      15530
      ],
      [
       "Serviços contábeis",
@@ -22233,7 +22233,7 @@
      ],
      [
       "Outros",
-      63197.27
+      78697.77
      ]
     ],
     "empresas": [
@@ -22269,9 +22269,9 @@
     }
    },
    "receitas": {
-    "total": 862280.64,
+    "total": 863305.89,
     "porFonte": {
-     "fundoEleitoral": 533239.5,
+     "fundoEleitoral": 534264.75,
      "fundoPartidario": 47478,
      "outros": 281563.14
     },
@@ -22290,10 +22290,10 @@
      ],
      [
       "Recursos de outros candidatos",
-      23117.5
+      24142.75
      ]
     ],
-    "estimavel": 49117.5
+    "estimavel": 50142.75
    }
   },
   "50002538714": {
@@ -22492,17 +22492,17 @@
   },
   "50002538760": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-29",
    "despesas": {
-    "total": 1965071.11,
+    "total": 1999660.11,
     "porTipo": [
+     [
+      "Publicidade por materiais impressos",
+      447678.78
+     ],
      [
       "Produção de programas de rádio, televisão ou vídeo",
       415000
-     ],
-     [
-      "Publicidade por materiais impressos",
-      413093.78
      ],
      [
       "Atividades de militância e mobilização de rua",
@@ -22526,7 +22526,7 @@
      ],
      [
       "Outros",
-      280072.33
+      280076.33
      ]
     ],
     "empresas": [
@@ -22562,11 +22562,11 @@
     }
    },
    "receitas": {
-    "total": 2042207.91,
+    "total": 2042907.91,
     "porFonte": {
-     "fundoEleitoral": 1800000,
+     "fundoEleitoral": 1800100,
      "fundoPartidario": 0,
-     "outros": 242207.91
+     "outros": 242807.91
     },
     "porOrigem": [
      [
@@ -22580,9 +22580,13 @@
      [
       "Recursos de pessoas físicas",
       42207.91
+     ],
+     [
+      "Recursos de outros candidatos",
+      700
      ]
     ],
-    "estimavel": 17000
+    "estimavel": 17700
    }
   },
   "50002538765": {
@@ -22686,7 +22690,7 @@
   },
   "50002538766": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-18",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 3064468.54,
     "porTipo": [
@@ -22756,9 +22760,9 @@
     }
    },
    "receitas": {
-    "total": 3205808.05,
+    "total": 3207648.05,
     "porFonte": {
-     "fundoEleitoral": 2088281.25,
+     "fundoEleitoral": 2090121.25,
      "fundoPartidario": 505300,
      "outros": 612226.8
     },
@@ -22773,10 +22777,10 @@
      ],
      [
       "Recursos de outros candidatos",
-      23281.25
+      25121.25
      ]
     ],
-    "estimavel": 138281.25
+    "estimavel": 140121.25
    }
   },
   "50002538767": {
@@ -22884,13 +22888,13 @@
   },
   "50002538769": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-12",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 2730011.79,
     "porTipo": [
      [
       "Atividades de militância e mobilização de rua",
-      1151851.6
+      1148962.6
      ],
      [
       "Publicidade por materiais impressos",
@@ -22918,7 +22922,7 @@
      ],
      [
       "Outros",
-      445675.95
+      448564.95
      ]
     ],
     "empresas": [
@@ -22954,9 +22958,9 @@
     }
    },
    "receitas": {
-    "total": 2841281.44,
+    "total": 2841881.44,
     "porFonte": {
-     "fundoEleitoral": 1836168.75,
+     "fundoEleitoral": 1836768.75,
      "fundoPartidario": 735788,
      "outros": 269324.69
     },
@@ -22975,10 +22979,10 @@
      ],
      [
       "Recursos de outros candidatos",
-      21268.75
+      21868.75
      ]
     ],
-    "estimavel": 111268.75
+    "estimavel": 111868.75
    }
   },
   "50002538770": {
@@ -32151,47 +32155,47 @@
   },
   "70002540832": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-28",
    "despesas": {
-    "total": 955747.46,
+    "total": 1220217.39,
     "porTipo": [
      [
       "Despesa com Impulsionamento de Conteúdos",
-      557270
-     ],
-     [
-      "Cessão ou locação de veículos",
-      93550
+      592970
      ],
      [
       "Publicidade por materiais impressos",
-      92360
-     ],
-     [
-      "Serviços prestados por terceiros",
-      48905
+      94663
      ],
      [
       "Despesas com pessoal",
-      45900
+      90672.31
      ],
      [
       "Atividades de militância e mobilização de rua",
-      26305
+      85888.93
      ],
      [
-      "Serviços advocatícios",
-      20000
+      "Serviços prestados por terceiros",
+      85585.18
+     ],
+     [
+      "Cessão ou locação de veículos",
+      68335
+     ],
+     [
+      "Publicidade por carros de som",
+      65000
      ],
      [
       "Outros",
-      71457.46
+      137102.97
      ]
     ],
     "empresas": [
      [
       "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
-      557270,
+      592970,
       "13347016000117"
      ],
      [
@@ -32200,14 +32204,14 @@
       "19751273000104"
      ],
      [
-      "BRITTUR TRANSPORTES E LOGISTICA LTDA",
-      54000,
-      "52197013000104"
+      "RWDF ENTRETENIMENTO LTDA",
+      65000,
+      "64297431000144"
      ],
      [
-      "RWDF ENTRETENIMENTO LTDA",
-      32500,
-      "64297431000144"
+      "BRITTUR TRANSPORTES E LOGISTICA LTDA",
+      58500,
+      "52197013000104"
      ],
      [
       "AGENCIA FACTUM SOLUCOES EM MARKETING E PUBLICIDADE LTDA",
@@ -32216,21 +32220,21 @@
      ]
     ],
     "pessoas": {
-     "valor": 115835,
-     "quantas": 77
+     "valor": 218991.98,
+     "quantas": 169
     }
    },
    "receitas": {
-    "total": 1217445.67,
+    "total": 1232445.67,
     "porFonte": {
      "fundoEleitoral": 657702.45,
-     "fundoPartidario": 194990.88,
+     "fundoPartidario": 209990.88,
      "outros": 364752.34
     },
     "porOrigem": [
      [
       "Recursos de partido político",
-      750176.67
+      765176.67
      ],
      [
       "Recursos de pessoas físicas",
@@ -32245,7 +32249,7 @@
       4619
      ]
     ],
-    "estimavel": 0
+    "estimavel": 15000
    }
   },
   "70002541286": {
@@ -33303,7 +33307,7 @@
   },
   "70002552934": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-21",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 3742130.64,
     "porTipo": [
@@ -36597,29 +36601,29 @@
   },
   "80002549445": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-10",
+   "entregueEm": "2026-11-30",
    "despesas": {
     "total": 321798.47,
     "porTipo": [
      [
-      "Cessão ou locação de veículos",
-      82800
-     ],
-     [
       "Atividades de militância e mobilização de rua",
       73724
+     ],
+     [
+      "Cessão ou locação de veículos",
+      66300
      ],
      [
       "Publicidade por adesivos",
       56705
      ],
      [
-      "Publicidade por materiais impressos",
-      21790
+      "Despesas com pessoal",
+      34320
      ],
      [
-      "Despesas com pessoal",
-      20320
+      "Publicidade por materiais impressos",
+      21790
      ],
      [
       "Serviços advocatícios",
@@ -36631,7 +36635,7 @@
      ],
      [
       "Outros",
-      36459.47
+      38959.47
      ]
     ],
     "empresas": [
@@ -36667,16 +36671,16 @@
     }
    },
    "receitas": {
-    "total": 374374.12,
+    "total": 380774.12,
     "porFonte": {
-     "fundoEleitoral": 337430.5,
+     "fundoEleitoral": 337341.5,
      "fundoPartidario": 0,
-     "outros": 36943.62
+     "outros": 43432.62
     },
     "porOrigem": [
      [
       "Recursos de outros candidatos",
-      199265.52
+      203265.52
      ],
      [
       "Recursos de partido político",
@@ -36684,14 +36688,14 @@
      ],
      [
       "Recursos de pessoas físicas",
-      25095
+      27495
      ],
      [
       "Recursos próprios",
       13.6
      ]
     ],
-    "estimavel": 52265.52
+    "estimavel": 58665.52
    }
   },
   "80002549451": {
@@ -37658,7 +37662,7 @@
   },
   "80002554483": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-25",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 93968.7,
     "porTipo": [
@@ -38298,7 +38302,7 @@
   },
   "90002540142": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-16",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 378709.71,
     "porTipo": [
@@ -38368,9 +38372,9 @@
     }
    },
    "receitas": {
-    "total": 461186.2,
+    "total": 449141.33,
     "porFonte": {
-     "fundoEleitoral": 405136.2,
+     "fundoEleitoral": 393091.33,
      "fundoPartidario": 0,
      "outros": 56050
     },
@@ -38381,7 +38385,7 @@
      ],
      [
       "Recursos de outros candidatos",
-      100093.34
+      88048.47
      ],
      [
       "Recursos próprios",
@@ -38392,7 +38396,7 @@
       3500
      ]
     ],
-    "estimavel": 83093.34
+    "estimavel": 71048.47
    }
   },
   "90002540149": {
@@ -39450,7 +39454,7 @@
   },
   "90002543128": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-19",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 393258.53,
     "porTipo": [
@@ -41378,7 +41382,7 @@
   },
   "90002544876": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-16",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 439610.5,
     "porTipo": [
@@ -41422,6 +41426,11 @@
       "51293483000109"
      ],
      [
+      "WANDIR ALLAN TALITA HAYASAKI SOCIEDADE DE ADVOGADOS",
+      40000,
+      "27689176000159"
+     ],
+     [
       "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
       35785,
       "13347016000117"
@@ -41435,15 +41444,10 @@
       "MW - AUDITORIA E CONSULTORIA SS LTDA",
       12000,
       "01732140000117"
-     ],
-     [
-      "FLASHPRINT GRAFICA E EDITORA LTDA",
-      11200,
-      "28688292000116"
      ]
     ],
     "pessoas": {
-     "valor": 275361,
+     "valor": 236171,
      "quantas": 278
     }
    },
@@ -41568,7 +41572,7 @@
   },
   "90002546219": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-17",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 723372.98,
     "porTipo": [
@@ -41638,9 +41642,9 @@
     }
    },
    "receitas": {
-    "total": 798485.13,
+    "total": 799582.63,
     "porFonte": {
-     "fundoEleitoral": 319281,
+     "fundoEleitoral": 320378.5,
      "fundoPartidario": 620,
      "outros": 478584.13
     },
@@ -41651,7 +41655,7 @@
      ],
      [
       "Recursos de outros candidatos",
-      344880.15
+      345977.65
      ],
      [
       "Recursos próprios",
@@ -41662,7 +41666,7 @@
       620
      ]
     ],
-    "estimavel": 75112.15
+    "estimavel": 76209.65
    }
   },
   "90002546220": {
@@ -42150,7 +42154,7 @@
   },
   "90002547010": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-16",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 1134403.78,
     "porTipo": [
@@ -42220,11 +42224,11 @@
     }
    },
    "receitas": {
-    "total": 1198992.5,
+    "total": 1208737.65,
     "porFonte": {
-     "fundoEleitoral": 632262.4,
+     "fundoEleitoral": 675707.65,
      "fundoPartidario": 450000,
-     "outros": 116730.1
+     "outros": 83030
     },
     "porOrigem": [
      [
@@ -42233,14 +42237,14 @@
      ],
      [
       "Recursos de outros candidatos",
-      303588
+      313333.15
      ],
      [
       "Recursos de pessoas físicas",
       69767.1
      ]
     ],
-    "estimavel": 64588
+    "estimavel": 74333.15
    }
   },
   "90002547018": {
@@ -42348,7 +42352,7 @@
   },
   "90002547030": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-19",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 1040384.5,
     "porTipo": [
@@ -42418,11 +42422,11 @@
     }
    },
    "receitas": {
-    "total": 1059868.48,
+    "total": 1071853.48,
     "porFonte": {
-     "fundoEleitoral": 450000,
-     "fundoPartidario": 313800,
-     "outros": 296068.48
+     "fundoEleitoral": 464310,
+     "fundoPartidario": 313680,
+     "outros": 293863.48
     },
     "porOrigem": [
      [
@@ -42435,14 +42439,14 @@
      ],
      [
       "Recursos de outros candidatos",
-      105685
+      117670
      ],
      [
       "Recursos próprios",
       2000
      ]
     ],
-    "estimavel": 18005
+    "estimavel": 29990
    }
   },
   "90002547032": {
@@ -42542,7 +42546,7 @@
   },
   "90002547039": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 708109,
     "porTipo": [
@@ -42706,8 +42710,8 @@
      ]
     ],
     "pessoas": {
-     "valor": 235200,
-     "quantas": 289
+     "valor": 236000,
+     "quantas": 290
     }
    },
    "receitas": {
@@ -43802,7 +43806,7 @@
     ],
     "empresas": [
      [
-      "A. V. OLIVEIRA DOS SANTOS INFORMATICA",
+      "A V OLIVEIRA DOS SANTOS INFORMATICA LTDA",
       75520,
       "01668163000100"
      ],
@@ -57823,7 +57827,7 @@
      [
       "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
       119984,
-      "34028316193742"
+      "34028316193661"
      ],
      [
       "BIGRAFICA EMBALAGENS LTDA",
@@ -61691,9 +61695,9 @@
   },
   "130002541998": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-26",
    "despesas": {
-    "total": 418993.93,
+    "total": 421182.48,
     "porTipo": [
      [
       "Materiais de expediente",
@@ -61713,7 +61717,7 @@
      ],
      [
       "Despesa com Impulsionamento de Conteúdos",
-      16529.52
+      18718.07
      ],
      [
       "Serviços prestados por terceiros",
@@ -61761,11 +61765,11 @@
     }
    },
    "receitas": {
-    "total": 517059.28,
+    "total": 518979.28,
     "porFonte": {
      "fundoEleitoral": 290000,
      "fundoPartidario": 94060.98,
-     "outros": 132998.3
+     "outros": 134918.3
     },
     "porOrigem": [
      [
@@ -61775,9 +61779,13 @@
      [
       "Recursos de pessoas físicas",
       132998.3
+     ],
+     [
+      "Recursos de outros candidatos",
+      1920
      ]
     ],
-    "estimavel": 98060.98
+    "estimavel": 99980.98
    }
   },
   "130002542000": {
@@ -63829,7 +63837,7 @@
   },
   "130002542048": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 612293.93,
     "porTipo": [
@@ -65302,7 +65310,7 @@
   },
   "130002542096": {
    "prestacao": "Final",
-   "entregueEm": "2026-10-30",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 757490.69,
     "porTipo": [
@@ -65372,11 +65380,11 @@
     }
    },
    "receitas": {
-    "total": 776169.16,
+    "total": 779785.82,
     "porFonte": {
-     "fundoEleitoral": 650000,
+     "fundoEleitoral": 653492.58,
      "fundoPartidario": 16070.86,
-     "outros": 110098.3
+     "outros": 110222.38
     },
     "porOrigem": [
      [
@@ -65384,11 +65392,15 @@
       776069.16
      ],
      [
+      "Recursos de outros candidatos",
+      3616.66
+     ],
+     [
       "Recursos de pessoas físicas",
       100
      ]
     ],
-    "estimavel": 16070.86
+    "estimavel": 19687.52
    }
   },
   "130002542107": {
@@ -77261,9 +77273,9 @@
   },
   "150002544178": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-02",
+   "entregueEm": "2026-11-27",
    "despesas": {
-    "total": 2649977.99,
+    "total": 2650505.3,
     "porTipo": [
      [
       "Despesas com pessoal",
@@ -77295,7 +77307,7 @@
      ],
      [
       "Outros",
-      251651.99
+      252179.3
      ]
     ],
     "empresas": [
@@ -77331,11 +77343,11 @@
     }
    },
    "receitas": {
-    "total": 2650689.35,
+    "total": 2651219.35,
     "porFonte": {
      "fundoEleitoral": 2640000,
      "fundoPartidario": 0,
-     "outros": 10689.35
+     "outros": 11219.35
     },
     "porOrigem": [
      [
@@ -77344,7 +77356,7 @@
      ],
      [
       "Recursos próprios",
-      10000
+      10530
      ],
      [
       "Recursos de outros candidatos",
@@ -82134,7 +82146,7 @@
   },
   "160002540782": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-25",
+   "entregueEm": "2026-11-10",
    "despesas": {
     "total": 2718680.45,
     "porTipo": [
@@ -82204,9 +82216,9 @@
     }
    },
    "receitas": {
-    "total": 2795571.68,
+    "total": 2793026.68,
     "porFonte": {
-     "fundoEleitoral": 1758813.18,
+     "fundoEleitoral": 1756268.18,
      "fundoPartidario": 763.3,
      "outros": 1035995.2
     },
@@ -82225,10 +82237,10 @@
      ],
      [
       "Recursos de outros candidatos",
-      18486.25
+      15941.25
      ]
     ],
-    "estimavel": 70471.68
+    "estimavel": 67926.68
    }
   },
   "160002540833": {
@@ -89612,7 +89624,7 @@
       "13347016000117"
      ],
      [
-      "SERVICAR S/A",
+      "SERVICAR LTDA",
       52251.25,
       "09798307000154"
      ],
@@ -89907,14 +89919,14 @@
       "10537623000151"
      ],
      [
-      "SERVICAR S/A",
+      "SERVICAR LTDA",
       34422.97,
       "09798307000154"
      ]
     ],
     "pessoas": {
-     "valor": 530959,
-     "quantas": 191
+     "valor": 531959,
+     "quantas": 192
     }
    },
    "receitas": {
@@ -89943,7 +89955,7 @@
   },
   "170002533346": {
    "prestacao": "Final",
-   "entregueEm": "2026-10-30",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 454291.97,
     "porTipo": [
@@ -90022,11 +90034,11 @@
     "porOrigem": [
      [
       "Recursos de pessoas físicas",
-      383899.97
+      375691.97
      ],
      [
       "Recursos próprios",
-      120000
+      128208
      ]
     ],
     "estimavel": 49608
@@ -90307,9 +90319,9 @@
   },
   "170002534906": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-27",
    "despesas": {
-    "total": 1310643.46,
+    "total": 1402701.56,
     "porTipo": [
      [
       "Publicidade por materiais impressos",
@@ -90325,23 +90337,23 @@
      ],
      [
       "Atividades de militância e mobilização de rua",
-      93770.92
+      91814.92
      ],
      [
       "Cessão ou locação de veículos",
       68630
      ],
      [
-      "Eventos de promoção da candidatura",
-      23960
+      "Serviços advocatícios",
+      40000
      ],
      [
-      "Despesa com Impulsionamento de Conteúdos",
-      16000
+      "Serviços contábeis",
+      40000
      ],
      [
       "Outros",
-      59591.54
+      113565.64
      ]
     ],
     "empresas": [
@@ -90372,8 +90384,8 @@
      ]
     ],
     "pessoas": {
-     "valor": 301520.92,
-     "quantas": 186
+     "valor": 379564.92,
+     "quantas": 189
     }
    },
    "receitas": {
@@ -91807,7 +91819,7 @@
   },
   "170002539230": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-30",
    "despesas": {
     "total": 769484,
     "porTipo": [
@@ -92575,7 +92587,7 @@
   },
   "170002540316": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 3254996.53,
     "porTipo": [
@@ -92584,20 +92596,16 @@
       1593929.03
      ],
      [
+      "Despesas com transporte ou deslocamento",
+      498511.5
+     ],
+     [
       "Despesa com Impulsionamento de Conteúdos",
       300000
      ],
      [
-      "Cessão ou locação de veículos",
-      274871.5
-     ],
-     [
       "Publicidade por adesivos",
       271360
-     ],
-     [
-      "Despesas com transporte ou deslocamento",
-      230000
      ],
      [
       "Serviços prestados por terceiros",
@@ -92608,8 +92616,12 @@
       150000
      ],
      [
+      "Serviços advocatícios",
+      150000
+     ],
+     [
       "Outros",
-      235326
+      91686
      ]
     ],
     "empresas": [
@@ -93830,13 +93842,13 @@
   },
   "170002542422": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-26",
    "despesas": {
-    "total": 640816.5,
+    "total": 539398.5,
     "porTipo": [
      [
       "Publicidade por materiais impressos",
-      462585
+      362485
      ],
      [
       "Despesa com Impulsionamento de Conteúdos",
@@ -93844,7 +93856,7 @@
      ],
      [
       "Atividades de militância e mobilização de rua",
-      48180
+      46860
      ],
      [
       "Serviços prestados por terceiros",
@@ -93852,13 +93864,13 @@
      ],
      [
       "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
-      51.5
+      53.5
      ]
     ],
     "empresas": [
      [
       "PBF GRAFICA E TEXTIL LTDA",
-      310585,
+      210485,
       "16994727000171"
      ],
      [
@@ -93878,19 +93890,19 @@
      ],
      [
       "#NULO",
-      51.5,
+      53.5,
       ""
      ]
     ],
     "pessoas": {
-     "valor": 48180,
-     "quantas": 70
+     "valor": 46860,
+     "quantas": 64
     }
    },
    "receitas": {
-    "total": 555398.5,
+    "total": 562615.72,
     "porFonte": {
-     "fundoEleitoral": 116000,
+     "fundoEleitoral": 123217.22,
      "fundoPartidario": 0,
      "outros": 439398.5
     },
@@ -93905,10 +93917,10 @@
      ],
      [
       "Recursos de partido político",
-      116000
+      123217.22
      ]
     ],
-    "estimavel": 16000
+    "estimavel": 23217.22
    }
   },
   "170002542424": {
@@ -94012,7 +94024,7 @@
   },
   "170002542425": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-24",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 546492.54,
     "porTipo": [
@@ -94107,7 +94119,7 @@
   },
   "170002542896": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-05",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 998871.15,
     "porTipo": [
@@ -94133,7 +94145,7 @@
      ],
      [
       "Cessão ou locação de veículos",
-      61300
+      39000
      ],
      [
       "Locação/cessão de bens imóveis",
@@ -94141,7 +94153,7 @@
      ],
      [
       "Outros",
-      78598.15
+      100898.15
      ]
     ],
     "empresas": [
@@ -94179,9 +94191,9 @@
    "receitas": {
     "total": 1035873.68,
     "porFonte": {
-     "fundoEleitoral": 1025967.22,
+     "fundoEleitoral": 1035711.22,
      "fundoPartidario": 0,
-     "outros": 9906.46
+     "outros": 162.46
     },
     "porOrigem": [
      [
@@ -94293,7 +94305,7 @@
   },
   "170002542909": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-25",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 592342.53,
     "porTipo": [
@@ -94363,11 +94375,11 @@
     }
    },
    "receitas": {
-    "total": 666618.38,
+    "total": 670934.71,
     "porFonte": {
-     "fundoEleitoral": 121963.38,
+     "fundoEleitoral": 124040.3,
      "fundoPartidario": 0,
-     "outros": 544655
+     "outros": 546894.41
     },
     "porOrigem": [
      [
@@ -94376,7 +94388,7 @@
      ],
      [
       "Recursos de partido político",
-      121963.38
+      126279.71
      ],
      [
       "Recursos próprios",
@@ -94387,7 +94399,7 @@
       5
      ]
     ],
-    "estimavel": 73913.38
+    "estimavel": 78229.71
    }
   },
   "170002542912": {
@@ -95385,13 +95397,13 @@
   },
   "170002544063": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-26",
    "despesas": {
-    "total": 3176252.51,
+    "total": 3176278.71,
     "porTipo": [
      [
       "Serviços prestados por terceiros",
-      1117880.55
+      1117880.75
      ],
      [
       "Publicidade por materiais impressos",
@@ -95419,7 +95431,7 @@
      ],
      [
       "Outros",
-      140449.96
+      140475.96
      ]
     ],
     "empresas": [
@@ -95455,11 +95467,11 @@
     }
    },
    "receitas": {
-    "total": 3178189.68,
+    "total": 3179278.71,
     "porFonte": {
      "fundoEleitoral": 3050000,
      "fundoPartidario": 0,
-     "outros": 128189.68
+     "outros": 129278.71
     },
     "porOrigem": [
      [
@@ -95469,6 +95481,10 @@
      [
       "Recursos de pessoas físicas",
       127500
+     ],
+     [
+      "Fundo Especial de Financiamento de Campanha",
+      1089.03
      ],
      [
       "Doações pela Internet",
@@ -100219,7 +100235,7 @@
   },
   "190002532805": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 1202701.5,
     "porTipo": [
@@ -100797,7 +100813,7 @@
   },
   "190002532819": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 3082782.46,
     "porTipo": [
@@ -100867,27 +100883,27 @@
     }
    },
    "receitas": {
-    "total": 3091989.27,
+    "total": 3102072.71,
     "porFonte": {
-     "fundoEleitoral": 3086677.27,
-     "fundoPartidario": 0,
-     "outros": 5312
+     "fundoEleitoral": 3093818.21,
+     "fundoPartidario": 2905,
+     "outros": 5349.5
     },
     "porOrigem": [
      [
       "Recursos de partido político",
-      3000000
+      3003004.56
      ],
      [
       "Recursos de outros candidatos",
-      86677.27
+      93756.15
      ],
      [
       "Recursos de pessoas físicas",
       5312
      ]
     ],
-    "estimavel": 8487.77
+    "estimavel": 18571.21
    }
   },
   "190002532820": {
@@ -101177,7 +101193,7 @@
   },
   "190002532834": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-01",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 2998500.39,
     "porTipo": [
@@ -101242,8 +101258,8 @@
      ]
     ],
     "pessoas": {
-     "valor": 1756641.86,
-     "quantas": 673
+     "valor": 1792066.75,
+     "quantas": 694
     }
    },
    "receitas": {
@@ -101367,7 +101383,7 @@
   },
   "190002533418": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 850000,
     "porTipo": [
@@ -102436,7 +102452,7 @@
   },
   "190002533688": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-23",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 869991.18,
     "porTipo": [
@@ -102506,9 +102522,9 @@
     }
    },
    "receitas": {
-    "total": 946739.86,
+    "total": 950592.36,
     "porFonte": {
-     "fundoEleitoral": 863517.96,
+     "fundoEleitoral": 867370.46,
      "fundoPartidario": 4704.56,
      "outros": 78517.34
     },
@@ -102518,15 +102534,15 @@
       807078.56
      ],
      [
-      "Recursos próprios",
-      70500
+      "Recursos de outros candidatos",
+      73013.8
      ],
      [
-      "Recursos de outros candidatos",
-      69161.3
+      "Recursos próprios",
+      70500
      ]
     ],
-    "estimavel": 76239.86
+    "estimavel": 80092.36
    }
   },
   "190002533695": {
@@ -103639,7 +103655,7 @@
   },
   "190002534633": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-10",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 1802500,
     "porTipo": [
@@ -103709,19 +103725,23 @@
     }
    },
    "receitas": {
-    "total": 1802500,
+    "total": 1831323.5,
     "porFonte": {
      "fundoEleitoral": 210000,
      "fundoPartidario": 602500,
-     "outros": 990000
+     "outros": 1018823.5
     },
     "porOrigem": [
      [
       "Recursos de partido político",
       1802500
+     ],
+     [
+      "Recursos de outros candidatos",
+      28823.5
      ]
     ],
-    "estimavel": 0
+    "estimavel": 28823.5
    }
   },
   "190002534708": {
@@ -103805,7 +103825,7 @@
   },
   "190002534839": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-15",
+   "entregueEm": "2026-11-28",
    "despesas": {
     "total": 2929693.87,
     "porTipo": [
@@ -103875,11 +103895,11 @@
     }
    },
    "receitas": {
-    "total": 3143890.32,
+    "total": 3145844.69,
     "porFonte": {
-     "fundoEleitoral": 2579441.37,
+     "fundoEleitoral": 2579598.24,
      "fundoPartidario": 0,
-     "outros": 564448.95
+     "outros": 566246.45
     },
     "porOrigem": [
      [
@@ -103891,19 +103911,19 @@
       437400
      ],
      [
-      "Recursos próprios",
-      109745.6
+      "Recursos de outros candidatos",
+      110347.1
      ],
      [
-      "Recursos de outros candidatos",
-      108392.73
+      "Recursos próprios",
+      109745.6
      ],
      [
       "Recursos de Financiamento Coletivo",
       100
      ]
     ],
-    "estimavel": 214092.73
+    "estimavel": 216047.1
    }
   },
   "190002535140": {
@@ -104498,13 +104518,13 @@
   },
   "190002536132": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-24",
+   "entregueEm": "2026-11-27",
    "despesas": {
-    "total": 1129127.28,
+    "total": 1131052.28,
     "porTipo": [
      [
       "Atividades de militância e mobilização de rua",
-      555887.23
+      557812.23
      ],
      [
       "Publicidade por materiais impressos",
@@ -104563,8 +104583,8 @@
      ]
     ],
     "pessoas": {
-     "valor": 630783.45,
-     "quantas": 394
+     "valor": 632708.45,
+     "quantas": 400
     }
    },
    "receitas": {
@@ -105365,7 +105385,7 @@
   },
   "190002538014": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 647709.17,
     "porTipo": [
@@ -105435,16 +105455,16 @@
     }
    },
    "receitas": {
-    "total": 665026.54,
+    "total": 703696.04,
     "porFonte": {
-     "fundoEleitoral": 251347.51,
+     "fundoEleitoral": 251797.51,
      "fundoPartidario": 0,
-     "outros": 413679.03
+     "outros": 451898.53
     },
     "porOrigem": [
      [
       "Recursos de pessoas físicas",
-      409756.17
+      410056.17
      ],
      [
       "Recursos de partido político",
@@ -105452,10 +105472,10 @@
      ],
      [
       "Recursos de outros candidatos",
-      4257.51
+      42627.01
      ]
     ],
-    "estimavel": 17270.37
+    "estimavel": 55939.87
    }
   },
   "190002538018": {
@@ -106497,7 +106517,7 @@
   },
   "190002540157": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-02",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 2832706.7,
     "porTipo": [
@@ -106567,11 +106587,11 @@
     }
    },
    "receitas": {
-    "total": 2877171.81,
+    "total": 2882171.81,
     "porFonte": {
      "fundoEleitoral": 1502645,
      "fundoPartidario": 0,
-     "outros": 1374526.81
+     "outros": 1379526.81
     },
     "porOrigem": [
      [
@@ -106580,14 +106600,14 @@
      ],
      [
       "Recursos de pessoas físicas",
-      1346039.16
+      1351039.16
      ],
      [
       "Recursos de outros candidatos",
       2645
      ]
     ],
-    "estimavel": 44132.65
+    "estimavel": 49132.65
    }
   },
   "190002540185": {
@@ -107162,7 +107182,7 @@
   },
   "190002541078": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-06",
+   "entregueEm": "2026-11-28",
    "despesas": {
     "total": 2029169.63,
     "porTipo": [
@@ -108318,9 +108338,9 @@
   },
   "190002541802": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-27",
    "despesas": {
-    "total": 929519.5,
+    "total": 954519.5,
     "porTipo": [
      [
       "Atividades de militância e mobilização de rua",
@@ -108328,7 +108348,7 @@
      ],
      [
       "Publicidade por materiais impressos",
-      178360
+      203360
      ],
      [
       "Despesa com Impulsionamento de Conteúdos",
@@ -108345,6 +108365,11 @@
     ],
     "empresas": [
      [
+      "POWER PRINT GRAFICA E EDITORA LTDA",
+      57500,
+      "19753199000157"
+     ],
+     [
       "FACTOR COMUNICACAO VISUAL LTDA",
       56950,
       "44448899000185"
@@ -108353,11 +108378,6 @@
       "FERREIRA CONSULTORIA DE NEGOCIOS LTDA",
       51710,
       "37762922000146"
-     ],
-     [
-      "POWER PRINT GRAFICA E EDITORA LTDA",
-      32500,
-      "19753199000157"
      ],
      [
       "ESFERA ATITUDE COMUNICACAO VISUAL LTDA",
@@ -108376,16 +108396,16 @@
     }
    },
    "receitas": {
-    "total": 839880,
+    "total": 842281.04,
     "porFonte": {
      "fundoEleitoral": 400000,
-     "fundoPartidario": 400000,
+     "fundoPartidario": 402401.04,
      "outros": 39880
     },
     "porOrigem": [
      [
       "Recursos de partido político",
-      800000
+      802401.04
      ],
      [
       "Recursos de pessoas físicas",
@@ -108396,7 +108416,7 @@
       7000
      ]
     ],
-    "estimavel": 27500
+    "estimavel": 29901.04
    }
   },
   "190002541803": {
@@ -108971,7 +108991,7 @@
   },
   "190002543065": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-02",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 968278.27,
     "porTipo": [
@@ -109260,9 +109280,9 @@
   },
   "190002543091": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-27",
    "despesas": {
-    "total": 1466621.17,
+    "total": 1466624.67,
     "porTipo": [
      [
       "Despesa com Impulsionamento de Conteúdos",
@@ -109294,7 +109314,7 @@
      ],
      [
       "Outros",
-      102903.62
+      102907.12
      ]
     ],
     "empresas": [
@@ -109330,9 +109350,9 @@
     }
    },
    "receitas": {
-    "total": 1482276.13,
+    "total": 1483676.13,
     "porFonte": {
-     "fundoEleitoral": 1415829,
+     "fundoEleitoral": 1417229,
      "fundoPartidario": 0,
      "outros": 66447.13
     },
@@ -109351,15 +109371,15 @@
      ],
      [
       "Recursos de outros candidatos",
-      129
+      1529
      ]
     ],
-    "estimavel": 15629
+    "estimavel": 17029
    }
   },
   "190002543092": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 1356313.43,
     "porTipo": [
@@ -109429,9 +109449,9 @@
     }
    },
    "receitas": {
-    "total": 1399773.74,
+    "total": 1398806.24,
     "porFonte": {
-     "fundoEleitoral": 916367.5,
+     "fundoEleitoral": 915400,
      "fundoPartidario": 15500,
      "outros": 467906.24
     },
@@ -109450,15 +109470,15 @@
      ],
      [
       "Recursos de outros candidatos",
-      26432.5
+      25465
      ]
     ],
-    "estimavel": 42787.74
+    "estimavel": 41820.24
    }
   },
   "190002543096": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 3086335.03,
     "porTipo": [
@@ -109528,11 +109548,11 @@
     }
    },
    "receitas": {
-    "total": 3157808.76,
+    "total": 3159208.76,
     "porFonte": {
      "fundoEleitoral": 2750000,
      "fundoPartidario": 250000,
-     "outros": 157808.76
+     "outros": 159208.76
     },
     "porOrigem": [
      [
@@ -109548,11 +109568,15 @@
       14723
      ],
      [
+      "Recursos de outros candidatos",
+      1400
+     ],
+     [
       "Recursos próprios",
       120
      ]
     ],
-    "estimavel": 60000
+    "estimavel": 61400
    }
   },
   "190002543097": {
@@ -109759,7 +109783,7 @@
   },
   "190002543298": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-02",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 1235503,
     "porTipo": [
@@ -109829,9 +109853,9 @@
     }
    },
    "receitas": {
-    "total": 1321155.61,
+    "total": 1324905.61,
     "porFonte": {
-     "fundoEleitoral": 1117741,
+     "fundoEleitoral": 1121491,
      "fundoPartidario": 0,
      "outros": 203414.61
     },
@@ -109846,14 +109870,14 @@
      ],
      [
       "Recursos de outros candidatos",
-      69787.45
+      73537.45
      ],
      [
       "Recursos de Financiamento Coletivo",
       20493
      ]
     ],
-    "estimavel": 85652.61
+    "estimavel": 89402.61
    }
   },
   "190002543309": {
@@ -110353,7 +110377,7 @@
   },
   "190002543363": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-01",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 2800000,
     "porTipo": [
@@ -110423,9 +110447,9 @@
     }
    },
    "receitas": {
-    "total": 2800000,
+    "total": 2801782.5,
     "porFonte": {
-     "fundoEleitoral": 2201371.15,
+     "fundoEleitoral": 2203153.65,
      "fundoPartidario": 598628.85,
      "outros": 0
     },
@@ -110433,9 +110457,13 @@
      [
       "Recursos de partido político",
       2800000
+     ],
+     [
+      "Recursos de outros candidatos",
+      1782.5
      ]
     ],
-    "estimavel": 0
+    "estimavel": 1782.5
    }
   },
   "190002543580": {
@@ -112293,7 +112321,7 @@
   },
   "200002533868": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-25",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 2499321.46,
     "porTipo": [
@@ -112384,7 +112412,7 @@
   },
   "200002533872": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-02",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 2831362.4,
     "porTipo": [
@@ -112454,11 +112482,11 @@
     }
    },
    "receitas": {
-    "total": 2994142.41,
+    "total": 2994245.47,
     "porFonte": {
      "fundoEleitoral": 2830500,
      "fundoPartidario": 0,
-     "outros": 163642.41
+     "outros": 163745.47
     },
     "porOrigem": [
      [
@@ -112467,7 +112495,7 @@
      ],
      [
       "Recursos de pessoas físicas",
-      156273.28
+      156376.34
      ],
      [
       "Recursos próprios",
@@ -112478,7 +112506,7 @@
       1513
      ]
     ],
-    "estimavel": 162773.28
+    "estimavel": 162876.34
    }
   },
   "200002533875": {
@@ -112582,7 +112610,7 @@
   },
   "200002533877": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-29",
    "despesas": {
     "total": 3018451.15,
     "porTipo": [
@@ -113370,7 +113398,7 @@
   },
   "200002534423": {
    "prestacao": "Final",
-   "entregueEm": "2026-10-30",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 746878.2,
     "porTipo": [
@@ -113440,9 +113468,9 @@
     }
    },
    "receitas": {
-    "total": 793936.52,
+    "total": 795276.02,
     "porFonte": {
-     "fundoEleitoral": 350498.5,
+     "fundoEleitoral": 351838,
      "fundoPartidario": 100000,
      "outros": 343438.02
     },
@@ -113461,15 +113489,15 @@
      ],
      [
       "Recursos de outros candidatos",
-      498.5
+      1838
      ]
     ],
-    "estimavel": 47048.5
+    "estimavel": 48388
    }
   },
   "200002534425": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 471849.9,
     "porTipo": [
@@ -113478,20 +113506,16 @@
       183707.18
      ],
      [
+      "Serviços prestados por terceiros",
+      79284
+     ],
+     [
       "Despesa com Impulsionamento de Conteúdos",
-      72000
+      60000
      ],
      [
       "Publicidade por adesivos",
       36320
-     ],
-     [
-      "Produção de programas de rádio, televisão ou vídeo",
-      35000
-     ],
-     [
-      "Serviços prestados por terceiros",
-      32284
      ],
      [
       "Serviços advocatícios",
@@ -113502,8 +113526,12 @@
       25000
      ],
      [
+      "Cessão ou locação de veículos",
+      15000
+     ],
+     [
       "Outros",
-      62538.72
+      47538.72
      ]
     ],
     "empresas": [
@@ -129858,17 +129886,17 @@
   },
   "240002533283": {
    "prestacao": "Final",
-   "entregueEm": "2026-10-30",
+   "entregueEm": "2026-11-28",
    "despesas": {
     "total": 620659.2,
     "porTipo": [
      [
       "Serviços prestados por terceiros",
-      260450
+      180450
      ],
      [
       "Atividades de militância e mobilização de rua",
-      82500
+      162500
      ],
      [
       "Serviços advocatícios",
@@ -130056,7 +130084,7 @@
   },
   "240002533831": {
    "prestacao": "Final",
-   "entregueEm": "2026-10-31",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 2632539.86,
     "porTipo": [
@@ -130126,11 +130154,11 @@
     }
    },
    "receitas": {
-    "total": 2656866,
+    "total": 2658866,
     "porFonte": {
      "fundoEleitoral": 2359183,
      "fundoPartidario": 136000,
-     "outros": 161683
+     "outros": 163683
     },
     "porOrigem": [
      [
@@ -130139,7 +130167,7 @@
      ],
      [
       "Recursos de pessoas físicas",
-      153650
+      155650
      ],
      [
       "Recursos de outros candidatos",
@@ -130150,7 +130178,7 @@
       8033
      ]
     ],
-    "estimavel": 24283
+    "estimavel": 26283
    }
   },
   "240002533833": {
@@ -130254,7 +130282,7 @@
   },
   "240002535434": {
    "prestacao": "Final",
-   "entregueEm": "2026-10-31",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 2541376.04,
     "porTipo": [
@@ -131121,7 +131149,7 @@
   },
   "240002539368": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-12",
+   "entregueEm": "2026-11-28",
    "despesas": {
     "total": 812850,
     "porTipo": [
@@ -131138,24 +131166,24 @@
       150000
      ],
      [
-      "Despesas com pessoal",
-      100568.38
-     ],
-     [
       "Serviços prestados por terceiros",
       74000
+     ],
+     [
+      "Despesas com pessoal",
+      55068.38
+     ],
+     [
+      "Atividades de militância e mobilização de rua",
+      45500
      ],
      [
       "Cessão ou locação de veículos",
       30000
      ],
      [
-      "Serviços advocatícios",
-      20000
-     ],
-     [
       "Outros",
-      44246.03
+      64246.03
      ]
     ],
     "empresas": [
@@ -131311,7 +131339,7 @@
   },
   "240002539376": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-29",
    "despesas": {
     "total": 3162723.74,
     "porTipo": [
@@ -146722,13 +146750,13 @@
   },
   "250002539593": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-22",
+   "entregueEm": "2026-11-27",
    "despesas": {
-    "total": 2334592.17,
+    "total": 2338336.11,
     "porTipo": [
      [
       "Atividades de militância e mobilização de rua",
-      967607.64
+      970376.18
      ],
      [
       "Serviços prestados por terceiros",
@@ -146756,7 +146784,7 @@
      ],
      [
       "Outros",
-      83586.56
+      84561.96
      ]
     ],
     "empresas": [
@@ -146787,8 +146815,8 @@
      ]
     ],
     "pessoas": {
-     "valor": 997227.64,
-     "quantas": 243
+     "valor": 1000967.58,
+     "quantas": 245
     }
    },
    "receitas": {
@@ -147609,7 +147637,7 @@
   },
   "250002539947": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-03",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 1085064.87,
     "porTipo": [
@@ -147679,9 +147707,9 @@
     }
    },
    "receitas": {
-    "total": 1720466.94,
+    "total": 1154228.6,
     "porFonte": {
-     "fundoEleitoral": 1710511.94,
+     "fundoEleitoral": 1144273.6,
      "fundoPartidario": 0,
      "outros": 9955
     },
@@ -147692,7 +147720,7 @@
      ],
      [
       "Recursos de outros candidatos",
-      630311.94
+      64073.6
      ],
      [
       "Recursos de pessoas físicas",
@@ -147703,7 +147731,7 @@
       2455
      ]
     ],
-    "estimavel": 635311.94
+    "estimavel": 69073.6
    }
   },
   "250002539952": {
@@ -152723,7 +152751,7 @@
   },
   "260002542491": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-02",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 6731279.26,
     "porTipo": [
@@ -152793,11 +152821,11 @@
     }
    },
    "receitas": {
-    "total": 6956485.05,
+    "total": 6972120.07,
     "porFonte": {
-     "fundoEleitoral": 6126505.96,
+     "fundoEleitoral": 6136668.98,
      "fundoPartidario": 8375,
-     "outros": 821604.09
+     "outros": 827076.09
     },
     "porOrigem": [
      [
@@ -152810,10 +152838,10 @@
      ],
      [
       "Recursos de outros candidatos",
-      162373.41
+      178008.43
      ]
     ],
-    "estimavel": 224373.41
+    "estimavel": 240008.43
    }
   },
   "260002545624": {
@@ -153210,7 +153238,7 @@
   },
   "260002547408": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-02",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 3020052,
     "porTipo": [
@@ -153280,9 +153308,9 @@
     }
    },
    "receitas": {
-    "total": 3073431.33,
+    "total": 3072284.21,
     "porFonte": {
-     "fundoEleitoral": 1040979.33,
+     "fundoEleitoral": 1039832.21,
      "fundoPartidario": 1960000,
      "outros": 72452
     },
@@ -153297,14 +153325,14 @@
      ],
      [
       "Recursos de outros candidatos",
-      41379.33
+      40232.21
      ],
      [
       "Recursos próprios",
       20000
      ]
     ],
-    "estimavel": 53379.33
+    "estimavel": 52232.21
    }
   },
   "260002547411": {
@@ -155530,7 +155558,7 @@
   },
   "270002544482": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-17",
+   "entregueEm": "2026-11-27",
    "despesas": {
     "total": 603763.21,
     "porTipo": [
@@ -155600,11 +155628,11 @@
     }
    },
    "receitas": {
-    "total": 678884.93,
+    "total": 681884.93,
     "porFonte": {
      "fundoEleitoral": 518270,
      "fundoPartidario": 2499.68,
-     "outros": 158115.25
+     "outros": 161115.25
     },
     "porOrigem": [
      [
@@ -155613,7 +155641,7 @@
      ],
      [
       "Recursos de pessoas físicas",
-      130200.5
+      133200.5
      ],
      [
       "Recursos próprios",
@@ -155624,7 +155652,7 @@
       3495
      ]
     ],
-    "estimavel": 75084.43
+    "estimavel": 78084.43
    }
   },
   "270002544484": {
@@ -157660,7 +157688,7 @@
   },
   "270002550085": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-13",
+   "entregueEm": "2026-11-26",
    "despesas": {
     "total": 516056.17,
     "porTipo": [
@@ -158242,7 +158270,7 @@
   },
   "280002542548": {
    "prestacao": "Final",
-   "entregueEm": "2026-11-25",
+   "entregueEm": "2026-11-30",
    "despesas": {
     "total": 135191226.03,
     "porTipo": [
